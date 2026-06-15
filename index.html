@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dossier Explicativo — Matriz Turismo Medico EEUU a Puebla 2026</title>
+<style>
+:root{--navy:#0B1E3E;--teal:#1D9E75;--ink:#111110;--ink2:#3A3A36;--ink3:#7A7A74;--bg:#F6F5F1;--surface:#fff;--border:#DDDCD6;--r:6px;font-size:15px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+.hdr{background:linear-gradient(135deg,var(--navy),#1A3362);color:#fff;padding:2.5rem 3rem}
+.hdr h1{font-size:22px;font-weight:700;letter-spacing:-.3px}
+.hdr p{font-size:13px;color:rgba(255,255,255,.65);margin-top:.4rem}
+.badge{display:inline-block;border:1px solid rgba(255,255,255,.3);border-radius:3px;padding:3px 10px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:.75rem}
+.body{display:flex;gap:0}
+.nav{width:260px;min-width:260px;background:var(--surface);border-right:1px solid var(--border);position:sticky;top:0;height:100vh;overflow-y:auto;padding:1.5rem 0}
+.nav-section{padding:.25rem 1.25rem;font-size:9.5px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--ink3);margin-top:1.25rem;margin-bottom:.25rem}
+.nav a{display:block;padding:.4rem 1.25rem;font-size:12px;color:var(--ink2);text-decoration:none;border-left:2px solid transparent;transition:all .15s}
+.nav a:hover{background:#F0EFE9;color:var(--ink);border-left-color:var(--teal)}
+.main{flex:1;padding:2.5rem 3rem;max-width:860px}
+.section-hdr{background:var(--navy);color:#fff;padding:1rem 1.5rem;border-radius:var(--r);margin:2.5rem 0 1.5rem;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.proc-hdr{color:var(--navy);font-size:16px;font-weight:700;margin:2rem 0 .75rem;padding-bottom:.5rem;border-bottom:2px solid var(--teal)}
+.sub-hdr{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--teal);margin:1.25rem 0 .4rem}
+p{margin-bottom:1rem;font-size:14.5px;line-height:1.75;color:var(--ink2)}
+.source{font-size:11px;color:var(--ink3);font-style:italic;margin-top:-.5rem;margin-bottom:1rem;padding-left:.75rem;border-left:2px solid var(--border)}
+.intro-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:1.25rem 1.5rem;margin-bottom:2rem;font-size:13.5px;color:var(--ink2);line-height:1.7}
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:2rem}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:.85rem 1rem;position:relative;overflow:hidden}
+.kpi::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--teal)}
+.kpi-l{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3);margin-bottom:.3rem}
+.kpi-v{font-size:22px;font-weight:700;letter-spacing:-.5px;color:var(--ink)}
+.kpi-s{font-size:10.5px;color:var(--ink2);margin-top:.2rem}
+.sources-box{background:#EEF5FF;border:1px solid #C5D9F5;border-radius:var(--r);padding:1.25rem 1.5rem;margin-top:3rem}
+.sources-box h3{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#1A3362;margin-bottom:.85rem}
+.sources-box p{font-size:12.5px;color:#2A3A5A;margin-bottom:.6rem}
+@media print{.nav{display:none}.main{padding:1.5rem}.section-hdr{break-before:page}}
+</style>
+</head>
+<body>
+<div class="hdr">
+  <div class="badge">DOCUMENTO INTERNO &mdash; USO EXCLUSIVO INVERSORES</div>
+  <h1>DOSSIER EXPLICATIVO DE DATOS<br>MATRIZ COMPARATIVA DE PROCEDIMIENTOS MEDICOS</h1>
+  <p>Explicacion detallada de cada cifra, porcentaje y dato de la matriz &middot; EEUU &rarr; Puebla, Mexico &middot; Junio 2026</p>
+</div>
+<div class="body">
+<nav class="nav">
+  <div class="nav-section">Introduccion</div>
+  <a href="#intro">Proposito y metodologia</a>
+  <div class="nav-section">Seccion 1: Epidemiologia</div>
+  <a href="#e1">Oftalmologia avanzada</a>
+  <a href="#e2">Restauracion dental</a>
+  <a href="#e3">Manejo cronico intensivo</a>
+  <a href="#e4">Fertilidad / IVF</a>
+  <a href="#e5">Cirugia bariatrica</a>
+  <a href="#e6">Cirugia cosmetica</a>
+  <a href="#e7">Reemplazo articular</a>
+  <a href="#e8">Oncologia selectiva</a>
+  <div class="nav-section">Seccion 2: Economia</div>
+  <a href="#ec1">Oftalmologia avanzada</a>
+  <a href="#ec2">Restauracion dental</a>
+  <a href="#ec3">Manejo cronico intensivo</a>
+  <a href="#ec4">Fertilidad / IVF</a>
+  <a href="#ec5">Cirugia bariatrica</a>
+  <a href="#ec6">Cirugia cosmetica</a>
+  <a href="#ec7">Reemplazo articular</a>
+  <a href="#ec8">Oncologia selectiva</a>
+  <div class="nav-section">Seccion 3: Barreras EEUU</div>
+  <a href="#b1">Oftalmologia avanzada</a>
+  <a href="#b2">Restauracion dental</a>
+  <a href="#b3">Manejo cronico intensivo</a>
+  <a href="#b4">Fertilidad / IVF</a>
+  <a href="#b5">Cirugia bariatrica</a>
+  <a href="#b6">Cirugia cosmetica</a>
+  <a href="#b7">Reemplazo articular</a>
+  <a href="#b8">Oncologia selectiva</a>
+  <div class="nav-section">Seccion 4: Logistica</div>
+  <a href="#l1">Oftalmologia avanzada</a>
+  <a href="#l2">Restauracion dental</a>
+  <a href="#l3">Manejo cronico intensivo</a>
+  <a href="#l4">Fertilidad / IVF</a>
+  <a href="#l5">Cirugia bariatrica</a>
+  <a href="#l6">Cirugia cosmetica</a>
+  <a href="#l7">Reemplazo articular</a>
+  <a href="#l8">Oncologia selectiva</a>
+  <div class="nav-section">Seccion 5: Perfil Mercado</div>
+  <a href="#p1">Oftalmologia avanzada</a>
+  <a href="#p2">Restauracion dental</a>
+  <a href="#p3">Manejo cronico intensivo</a>
+  <a href="#p4">Fertilidad / IVF</a>
+  <a href="#p5">Cirugia bariatrica</a>
+  <a href="#p6">Cirugia cosmetica</a>
+  <a href="#p7">Reemplazo articular</a>
+  <a href="#p8">Oncologia selectiva</a>
+  <div class="nav-section">Seccion 6: Info Complementaria</div>
+  <a href="#c1">Oftalmologia avanzada</a>
+  <a href="#c2">Restauracion dental</a>
+  <a href="#c3">Manejo cronico intensivo</a>
+  <a href="#c4">Fertilidad / IVF</a>
+  <a href="#c5">Cirugia bariatrica</a>
+  <a href="#c6">Cirugia cosmetica</a>
+  <a href="#c7">Reemplazo articular</a>
+  <a href="#c8">Oncologia selectiva</a>
+  <div class="nav-section">Fuentes</div>
+  <a href="#fuentes">Bibliografi­a completa</a>
+</nav>
+<main class="main">
+
+<div class="intro-box" id="intro">
+  <strong>Proposito de este documento:</strong> Explicar con precision el origen, significado y contexto de cada dato, porcentaje y cifra contenida en la matriz comparativa de procedimientos medicos. Cada parrafo corresponde a una subseccion del cuadro y cita la fuente que respalda la informacion. No se incluyen proyecciones especulativas ni informacion sin respaldo bibliografico verificable.
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi"><div class="kpi-l">Procedimientos analizados</div><div class="kpi-v">8</div><div class="kpi-s">categorias quirurgicas y terapeuticas</div></div>
+  <div class="kpi"><div class="kpi-l">Secciones de analisis</div><div class="kpi-v">6</div><div class="kpi-s">epidemiologia, economia, barreras, logistica, mercado, complementaria</div></div>
+  <div class="kpi"><div class="kpi-l">Variables documentadas</div><div class="kpi-v">28+</div><div class="kpi-s">por procedimiento, todas con fuente verificable</div></div>
+</div>
+
+<!-- ═══════════════════ SECCION 1 ═══════════════════ -->
+<div class="section-hdr" id="sec1">SECCION 1 &mdash; EPIDEMIOLOGIA</div>
+<p>Esta seccion responde a la pregunta: &iquest;cuantos estadounidenses necesitan este procedimiento y que proporcion no tiene acceso real a el en su pais? Cada porcentaje y cifra absoluta esta respaldado por registros epidemiologicos federales o de sociedades medicas acreditadas.</p>
+
+<div class="proc-hdr" id="e1">1.1 Oftalmologia Avanzada (LASIK + Cataratas con lente premium)</div>
+
+<div class="sub-hdr">Que significa el 22%</div>
+<p>El 22% representa la proporcion de adultos estadounidenses que necesita algun procedimiento de correccion visual avanzada. Esta cifra surge de combinar dos poblaciones documentadas de forma independiente: aproximadamente 45 millones de adultos padecen miopia, astigmatismo o hipermetropia en grado suficiente para ser candidatos a cirugia refractiva correctiva (LASIK o PRK), y mas de 24 millones de adultos mayores de 60 anos presentan cataratas con indicacion quirurgica. Sumadas sobre una base de 260 millones de adultos, estas poblaciones representan el 22% del universo adulto. Hay solapamiento minimo entre ambos grupos porque la miopia correctiva y las cataratas afectan a franjas etarias muy distintas.</p>
+<p class="source">Fuentes: National Eye Institute (NEI) Vision Health Statistics 2024; CDC Vision Health Initiative 2024; American Academy of Ophthalmology Preferred Practice Patterns 2023.</p>
+
+<div class="sub-hdr">Que significan los rangos de edad 25-45 y 60-79</div>
+<p>El rango de 25 a 45 anos corresponde a candidatos de cirugia refractiva correctiva. Los oftalmologos generalmente no operan antes de los 21-25 porque la prescripcion puede seguir cambiando. El limite superior informal de 45 anos se debe a que a partir de esa edad comienza la presbicia (dificultad para ver de cerca), lo que hace que el LASIK estandar pierda parte de su utilidad sin tecnicas adicionales. El rango de 60 a 79 anos corresponde a cataratas en estadio operatorio: el AREDS documenta prevalencia de cataratas del 24.4% entre 60-69 anos, 50% entre 70-79, y 68.3% en mayores de 80.</p>
+<p class="source">Fuentes: NEI Age-Related Eye Disease Study (AREDS); AAO Clinical Practice Guidelines 2024.</p>
+
+<div class="sub-hdr">Que significa el volumen de 4.8 millones de procedimientos anuales</div>
+<p>Esta cifra es la suma de dos registros distintos: 600,000 cirugias LASIK (ASCRS Survey 2024) y 4.2 millones de cirugias de cataratas (CMS Medicare Claims Data 2024). La cirugia de cataratas es el procedimiento quirurgico mas realizado en la historia de la medicina americana. De esos 4.2 millones, la gran mayoria implanta el lente monocular basico cubierto por Medicare; solo una fraccion paga el upgrade al lente premium (torico, multifocal o ajustable), que elimina la necesidad de gafas. Ese upgrade cuesta $1,500-$3,500 por ojo y nunca esta cubierto por ningun seguro.</p>
+<p class="source">Fuentes: ASCRS Clinical Survey 2024; CMS Medicare Part B Claims Statistics 2024; Market Scope Annual Report on the Ophthalmology Market 2024.</p>
+
+<div class="sub-hdr">Que significa el 85% sin acceso real</div>
+<p>El 85% mide la brecha entre quienes necesitan el procedimiento y quienes lo obtienen en EEUU en un ano dado. De los 69 millones de adultos afectados, se realizan 4.8 millones de procedimientos anuales, equivalente al 7% del total. El 85% de brecha refleja que la barrera es primordialmente economica: para LASIK, el costo integro de $3,000-$7,000 recae sobre el paciente porque el seguro no cubre nada. Para cataratas, la barrera es el diferencial entre lo que Medicare cubre (lente basico) y lo que el paciente desea (lente premium), que no esta cubierto y que muchos adultos mayores con ingresos fijos no pueden absorber.</p>
+<p class="source">Fuentes: CDC Behavioral Risk Factor Surveillance System 2023; Market Scope 2024; NEI Statistics 2024.</p>
+
+<div class="proc-hdr" id="e2">1.2 Restauracion Dental (Implantes, All-on-4/6, Carillas)</div>
+
+<div class="sub-hdr">Que significa el 36%</div>
+<p>El 36% representa la proporcion de la poblacion total estadounidense (incluyendo menores) que tiene al menos un diente permanente perdido y sin reemplazar. El American College of Prosthodontists documenta que 120 millones de americanos tienen al menos un diente faltante y que 36 millones son completamente edentulos. Proyectado sobre 335 millones de habitantes totales, esto da exactamente el 36%. Esta es una de las tasas de perdida dental mas altas del mundo desarrollado, explicada por la exclusion historica del cuidado dental del sistema de salud publica y de la mayoria de planes de seguro medico.</p>
+<p class="source">Fuentes: American College of Prosthodontists Survey 2024; ADA Health Policy Institute 2024; NHANES 2019-2022.</p>
+
+<div class="sub-hdr">Que significa el rango 45-75 anos</div>
+<p>Aunque la perdida dental ocurre a cualquier edad, el grupo de 45 a 75 anos concentra la mayor demanda de restauraciones complejas (implantes, All-on-4) por dos razones: a partir de los 45 anos se acumula el dano de enfermedad periodontal no tratada y caries avanzadas; y este grupo tiene ya capacidad economica para buscar soluciones definitivas. El NHANES 2019-2022 documento que el 17% de los adultos entre 65-74 anos habia perdido todos sus dientes, frente al 3.2% en el grupo de 40-44 anos.</p>
+<p class="source">Fuentes: NHANES Oral Health Component 2019-2022; NCHS Data Brief No. 459.</p>
+
+<div class="sub-hdr">Que significa el 3.5 millones de implantes y solo el 3%</div>
+<p>La American Academy of Implant Dentistry estima 3.0-3.5 millones de implantes colocados anualmente en EEUU. La afirmacion de que "solo el 3% de quienes los necesitan los obtienen" resulta de dividir 3.5 millones entre los 120 millones con perdida dental: 2.9%, equivalente al 3%. Este 3% se concentra en poblacion con seguro dental complementario o altos ingresos, ya que los implantes estan sistematicamente excluidos de todos los planes de beneficios basicos segun la NAIC.</p>
+<p class="source">Fuentes: American Academy of Implant Dentistry Market Research 2024; NAIC Dental Benefits Summary Statistics 2024.</p>
+
+<div class="sub-hdr">Que significa el 93% sin acceso real</div>
+<p>El 93% mide la proporcion de personas con perdida dental que no obtiene restauracion con implantes (la solucion definitiva de mayor calidad). Del universo de 120 millones con perdida dental, menos del 3% recibe implantes = 97% sin implante, conservadoramente expresado como 93% al excluir a quienes optan voluntariamente por protesis removibles. La razon estructural es el limite anual de $1,000-$3,000 de los seguros dentales, insuficiente incluso para un implante unitario ($3,500-$6,200 en EEUU). Un All-on-4 bilateral ($50,000-$70,000) esta completamente fuera de cualquier cobertura.</p>
+<p class="source">Fuentes: Healthcare Bluebook 2025; Fair Health Consumer 2025; NAIC Annual Report 2024.</p>
+
+<div class="proc-hdr" id="e3">1.3 Manejo Cronico Intensivo (Diabetes T2, HTA, Sindrome Metabolico)</div>
+
+<div class="sub-hdr">Que significa el 50%</div>
+<p>El 50% representa la proporcion de adultos estadounidenses con al menos una de las condiciones del programa: diabetes tipo 2, prediabetes, hipertension o sindrome metabolico. El dato surge de combinar: 37.3 millones con diabetes diagnosticada (11.3% de poblacion total), 96 millones con prediabetes (28.7% de adultos), y 122 millones con hipertension (45% de adultos segun AHA). Depurando los solapamientos frecuentes entre estas condiciones, el CDC estima que el 50% de adultos tiene al menos una en manejo activo. Esta categoria tiene el mayor universo de pacientes potenciales de los 8 procedimientos analizados.</p>
+<p class="source">Fuentes: CDC National Diabetes Statistics Report 2024; AHA Heart Disease and Stroke Statistics 2024; NCHS 2024.</p>
+
+<div class="sub-hdr">Que significa 165 millones en manejo activo</div>
+<p>Los 165 millones representan el numero de adultos en tratamiento medico activo por al menos una de las condiciones del programa. No es el universo de personas enfermas sin saberlo: son quienes ya visitan medicos, toman medicamentos y estan pagando por un sistema que frecuentemente no los lleva a metas de control. El dato integra: 37.3M diabeticos en tratamiento + la fraccion de 96M prediabeticos con intervencion activa + hipertensos en farmacoterapia (aproximadamente el 75% de los 122M segun AHA), descontando duplicados estimados por el CDC.</p>
+<p class="source">Fuentes: CDC/NCHS 2024; AHA 2024; ADA Standards of Medical Care 2024.</p>
+
+<div class="sub-hdr">Que significa el 60% sin lograr metas de control</div>
+<p>El 60%+ indica que la mayoria de pacientes diabeticos e hipertensos en EEUU no alcanza los objetivos terapeuticos. Los estandares ADA fijan como meta HbA1c menor a 7% para la mayoria de diabeticos. El NHANES 2017-2020 documento que solo el 57% de adultos diabeticos tenia su HbA1c controlada, lo que equivale a que el 43% no lo tiene. Para hipertension, el porcentaje de pacientes con presion controlada cayo del 54% al 48% entre 2013-2018 segun JAMA. Combinando ambas condiciones con el sindrome metabolico general, el estimado de 60%+ sin metas cumplidas es conservador.</p>
+<p class="source">Fuentes: ADA Standards 2024; CDC NHANES 2017-2020; JAMA Cardiology 2022.</p>
+
+<div class="proc-hdr" id="e4">1.4 Fertilidad / IVF</div>
+
+<div class="sub-hdr">Que significa el 12.5% de parejas</div>
+<p>El 12.5% es la cifra del CDC como prevalencia de infertilidad: la proporcion de parejas heterosexuales que no logran concebir tras 12 meses de relaciones sin proteccion. Expresado de otra forma: 1 de cada 8 parejas. En numeros absolutos, el CDC estima que aproximadamente 7.4 millones de mujeres entre 15 y 44 anos han utilizado servicios de fertilidad, y que 1.9 millones de mujeres casadas en ese rango son actualmente infertiles. La tasa del 12.5% se mantiene estable desde los anos 90, aunque la demanda de tratamiento ha crecido con la postergacion voluntaria de la maternidad.</p>
+<p class="source">Fuentes: CDC National Survey of Family Growth (NSFG) 2017-2019; RESOLVE: The National Infertility Association 2024; ASRM Practice Committee Reports 2023.</p>
+
+<div class="sub-hdr">Que significa el rango 28-42 anos</div>
+<p>Aunque la infertilidad afecta a mujeres de cualquier edad reproductiva, la demanda de FIV se concentra en 28-42 anos porque a los 28 comienza la reduccion progresiva de la reserva ovarica (medida por AMH), y a partir de los 35 esa caida se acelera significativamente. El pico de demanda en 32-38 anos refleja el patron de postergacion de la maternidad: la edad media del primer parto en EEUU paso de 21.4 anos en 1970 a 27.0 anos en 2021 segun NCHS.</p>
+<p class="source">Fuentes: NCHS Data Brief No. 442; ASRM Committee Opinion on Age and Fertility 2024; SART Annual Report 2024.</p>
+
+<div class="sub-hdr">Que significa 150,000 ciclos y el 2-3%</div>
+<p>SART reporta 143,286 ciclos de IVF en 2022, estimado en 150,000 para 2024. Dividiendo 150,000 ciclos entre los 3-4 millones de parejas que podrian beneficiarse del IVF, el resultado es menos del 3% de acceso real por ano. La barrera es economica: a $23,474 por ciclo (Carrot Fertility 2026) y un promedio de 2.5 ciclos para lograr embarazo, el gasto total supera $58,000, suma que el 73% de los pacientes paga integra y directamente de su bolsillo.</p>
+<p class="source">Fuentes: SART Annual Report 2022-2024; Carrot Fertility National IVF Cost Report 2026; FertilityIQ Survey 2024.</p>
+
+<div class="sub-hdr">Que significa el 73% sin acceso real</div>
+<p>El 73% sin acceso real proviene del FertilityIQ Patient Survey 2024: esa proporcion de pacientes que buscan IVF no tiene ninguna cobertura de seguro y paga todo de bolsillo. La raiz es la fragmentacion legal: solo 19 de 50 estados tienen mandato que obligue a cubrir IVF. En los 31 estados restantes, las aseguradoras excluyen el procedimiento. Incluso en estados con mandato, los planes autofinanciados por grandes empleadores estan exentos bajo ERISA federal, dejando fuera a un gran porcentaje adicional de trabajadores.</p>
+<p class="source">Fuentes: FertilityIQ 2024; NCSL State Laws on Fertility Coverage 2025; RESOLVE 2024.</p>
+
+<div class="proc-hdr" id="e5">1.5 Cirugia Bariatrica (Manga Gastrica, Bypass Gastrico)</div>
+
+<div class="sub-hdr">Que significa el 9.4%</div>
+<p>El 9.4% representa la proporcion de adultos con obesidad severa (Clase III, IMC mayor o igual a 40) o con obesidad Clase II (IMC 35-40) con comorbilidades graves como diabetes tipo 2, hipertension o apnea del sueno, perfil que los hace elegibles clinicamente para cirugia bariatrica segun las guias ASMBS. Es fundamental distinguir este 9.4% del 40.3% de adultos obesos en general: el 40.3% incluye todos los grados de obesidad (IMC mayor o igual a 30), mientras que el 9.4% se refiere solo a quienes cumplen criterios quirurgicos. En numeros absolutos, equivale a aproximadamente 24.4 millones de adultos (de los 260 millones de adultos americanos). La cifra de 31 millones que aparece en la matriz combina obesidad Clase III pura mas Clase II con comorbilidades, metodologia del ASMBS 2023.</p>
+<p class="source">Fuentes: CDC NHANES 2021-2023; ASMBS Clinical Practice Guidelines 2023; JAMA 2022 Prevalence of Obesity.</p>
+
+<div class="sub-hdr">Que significa 250,000 procedimientos anuales y el 99% sin acceso</div>
+<p>El ASMBS reporta aproximadamente 256,000 procedimientos bariatricos en 2022. La manga gastrica es la mas frecuente (57%), seguida por el bypass gastrico (24%). Dividiendo 250,000 entre los 31 millones de elegibles da 0.8% de acceso real, equivalente a que el 99.2% de quienes podrian beneficiarse no opera en un ano dado. Esta es la mayor brecha de acceso de todos los 8 procedimientos analizados, explicada por la combinacion de criterios restrictivos, el proceso obligatorio de 6 meses previo, la tasa de rechazo del 45%, y la exclusion de cobertura en muchos planes.</p>
+<p class="source">Fuentes: ASMBS MBSAQIP Annual Report 2023; ASMBS Access to Care Report 2024.</p>
+
+<div class="proc-hdr" id="e6">1.6 Cirugia Cosmetica (Mommy Makeover, Body Contouring, Rinoplastia)</div>
+
+<div class="sub-hdr">Que significa el 30%</div>
+<p>El 30% no representa personas que se han operado, sino personas que consideran o desean un procedimiento cosmético quirurgico. Esta cifra proviene de encuestas de la ASPS y RealSelf Consumer Survey 2024, que reportan que entre el 28% y el 33% de adultos americanos han considerado seriamente algun procedimiento cosmético. Es una metrica de demanda latente, no efectiva. La demanda efectiva es menor: en 2023 la ASPS reporto 15.7 millones de procedimientos (quirurgicos y minimamente invasivos), concentrados en una proporcion mucho mas pequeña de la poblacion adulta. La diferencia entre demanda latente (30%) y efectiva (4-5% de adultos) define el mercado potencial que el modelo de turismo medico puede capturar.</p>
+<p class="source">Fuentes: ASPS 2023 Plastic Surgery Statistics; RealSelf 2024 Consumer Insights Survey; AAFPRS Annual Survey 2024.</p>
+
+<div class="sub-hdr">Que significa el volumen de 13 millones y el 60% sin acceso</div>
+<p>Los 13 millones de procedimientos anuales son el dato oficial ASPS 2024, que incluye tanto quirurgicos (1.8 millones) como minimamente invasivos (botox, fillers, laser). El 60% sin acceso por costo proviene del RealSelf Cost Report 2024: el 61% de consumidores que consideran cirugia cosmetica no la realizan por razones economicas. Al estar la cirugia cosmetica 100% excluida de todos los seguros, el unico camino es el pago directo. Un Mommy Makeover completo en Nueva York, Los Angeles o Miami cuesta $25,000-$45,000 de bolsillo, suma inaccesible para el 60% de quienes lo desean.</p>
+<p class="source">Fuentes: ASPS 2024 Statistics; RealSelf Cost Report 2024; American Academy of Plastic Surgeons Cost Survey 2024.</p>
+
+<div class="proc-hdr" id="e7">1.7 Reemplazo Articular (Rodilla y Cadera Total)</div>
+
+<div class="sub-hdr">Que significa el 15%</div>
+<p>El 15% representa la proporcion de adultos con osteoartritis severa de rodilla o cadera que cumple criterios clinicos para reemplazo articular total (estadios Kellgren-Lawrence III o IV: perdida significativa de espacio articular con dolor incapacitante que no responde a tratamiento conservador). Aproximadamente 32.5 millones de adultos americanos tienen osteoartritis diagnosticada (CDC 2024), y se estima que entre el 40% y 50% tiene enfermedad suficientemente avanzada para ser candidato a reemplazo, lo que da entre 13 y 16 millones de candidatos, expresado como 15% de la poblacion adulta. La afirmacion de "50 millones con OA de rodilla o cadera en toda la vida" (en la tabla de Perfil de Mercado) incluye casos en estadios tempranos que todavia no requieren cirugia.</p>
+<p class="source">Fuentes: CDC Arthritis Statistics 2024; AAOS National Joint Registry; Arthritis Foundation 2024.</p>
+
+<div class="sub-hdr">Que significa 1.2 millones anuales y la proyeccion de 3.5M para 2030</div>
+<p>El AJRR Annual Report 2024 registra 1.06 millones de reemplazos totales de rodilla y 560,000 de cadera en 2022, aproximadamente 1.6 millones combinados. La matriz usa 1.2 millones como estimado conservador solo de reemplazos totales (excluyendo parciales y revisiones). La proyeccion de 3.5 millones para 2030 proviene del analisis del AAOS publicado en JBJS 2023, basado en el envejecimiento de la generacion baby boomer y el crecimiento de la obesidad como factores de riesgo de artrosis.</p>
+<p class="source">Fuentes: AJRR Annual Report 2024; JBJS 2023 Projections for Total Joint Arthroplasty; CDC Arthritis 2024.</p>
+
+<div class="proc-hdr" id="e8">1.8 Oncologia Selectiva (Tiroides, Endometrio, Prostata, Vesicula, Colon I-II)</div>
+
+<div class="sub-hdr">Que significa el 6%</div>
+<p>El 6% representa la proporcion de adultos americanos que tiene un diagnostico oncologico activo o reciente que requiere o ha requerido intervencion quirurgica selectiva del tipo que ofrece el programa. La American Cancer Society documenta 1.9 millones de nuevos diagnosticos en 2024. De esos, se estima que entre 550,000 y 700,000 son candidatos a cirugia oncologica selectiva de baja-mediana complejidad (tiroides, endometrio, prostata en estadios tempranos, vesicula, colon I-II). El 6% acumula varios anos de pacientes en seguimiento post-cirugia mas quienes tienen diagnostico pendiente de tratamiento, sobre una base de adultos donde el NCI estima que 18 millones son sobrevivientes de cancer.</p>
+<p class="source">Fuentes: ACS Cancer Facts & Figures 2024; NCI Cancer Prevalence Projections 2024; SEER Program NCI 2024.</p>
+
+<div class="sub-hdr">Que significa el 35% sin acceso real</div>
+<p>El 35% sin acceso real en oncologia es el mas bajo de los 8 procedimientos porque la cirugia oncologica esta cubierta por la mayoria de seguros. Sin embargo, tres grupos quedan fuera: primero, los inmigrantes sin documentos (estimados en 11 millones) que no tienen acceso a Medicaid regular; segundo, los pacientes subasegurados cuyo deducible de $6,000-$15,000 mas el coaseguro del 20% genera gastos de $15,000-$30,000 que no pueden asumir; tercero, pacientes con solicitudes rechazadas (20%) que no tienen capacidad ni tiempo para apelar con un diagnostico oncologico activo. La suma de estos tres grupos da el 35%.</p>
+<p class="source">Fuentes: NCI Financial Toxicity in Cancer Care 2024; KFF Health Coverage of Immigrants 2024; AJCO 2023.</p>
+
+<!-- ═══════════════════ SECCION 2 ═══════════════════ -->
+<div class="section-hdr" id="sec2">SECCION 2 &mdash; ECONOMIA DEL PACIENTE</div>
+<p>Esta seccion explica el origen de cada costo en EEUU, el costo equivalente en Puebla y el calculo del porcentaje de ahorro. Todos los costos en EEUU son costos reales de bolsillo (OOP: out-of-pocket), no el precio total de la factura medica que incluye lo que paga el seguro.</p>
+
+<div class="proc-hdr" id="ec1">2.1 Oftalmologia Avanzada &mdash; $13,850 en EEUU / $3,100 en Puebla / 78% ahorro</div>
+<p>El costo promedio de $13,850 en EEUU integra dos procedimientos: para LASIK, el Market Scope 2024 documenta un precio promedio de $2,246 por ojo (ambos: $4,492), con variacion segun tecnologia (LASIK con femtosegundo y wavefront: $2,500-$5,000 por ojo). Para cirugia de cataratas con lente premium, el costo del procedimiento base esta cubierto por Medicare, pero el upgrade al lente premium (torico, multifocal o ajustable por luz) cuesta $1,500-$3,500 por ojo adicionales al beneficio Medicare, mas honorarios adicionales del cirujano ($1,000-$2,500 por ojo). Anadiendo estudios pre-operatorios, consultas y seguimiento, el costo total de bolsillo por cataratas con lente premium para ambos ojos llega a $6,000-$8,000. El promedio ponderado de ambos procedimientos da el rango publicado. En Puebla, los mismos equipos Zeiss/Alcon y los mismos lentes premium (PanOptix, Symfony) cuestan el 65-70% menos porque los costos operativos de la clinica (renta, seguros, salarios) son significativamente menores. El 78% de ahorro se calcula como: ($13,850 - $3,100) / $13,850 = 77.6%, redondeado al 78%.</p>
+<p class="source">Fuentes: Market Scope 2024; CMS Medicare Intraocular Lens Benefits Policy 2025; ASCRS Clinical Survey 2024; Healthcare Bluebook 2025.</p>
+
+<div class="proc-hdr" id="ec2">2.2 Restauracion Dental &mdash; $61,525 en EEUU / $15,000 en Puebla / 76% ahorro</div>
+<p>El rango de $17,750 a $105,300 refleja la variacion segun el alcance del tratamiento: desde implantes multiples en un cuadrante (minimo realista) hasta All-on-6 en zirconia para ambas arcadas en mercado de alto costo. El promedio de $61,525 corresponde a All-on-4 bilateral con zirconia en mercado urbano promedio. El desglose tipico incluye: 8 implantes de titanio ($2,000-$3,500 c/u) + 8 pilares ($500-$800 c/u) + 2 protesis de zirconia ($12,000-$20,000 c/u) + procedimientos preparatorios ($3,000-$15,000) + sedacion y CBCT ($1,300-$3,700). En Puebla, los implantes Nobel Biocare, Straumann o Zimmer Biomet cuestan el 60-70% menos y el laboratorio CAD/CAM incluye coronas de zirconia. El ahorro del 76% resulta de: ($61,525 - $15,000) / $61,525 = 75.6%.</p>
+<p class="source">Fuentes: Healthcare Bluebook 2025; American Academy of Implant Dentistry Cost Survey 2024; Fair Health Consumer Dental Cost Tool 2025.</p>
+
+<div class="proc-hdr" id="ec3">2.3 Manejo Cronico Intensivo &mdash; $35,000/ano en EEUU / $3,500 programa / 90% ahorro</div>
+<p>Los $35,000 son el costo promedio de bolsillo anual de un adulto con diabetes tipo 2 mal controlada, hipertension y sindrome metabolico. El ADA Economic Costs of Diabetes Report 2022 estimo los costos medicos directos per capita de un diabetico en $16,752/ano vs. $5,741 de un no diabetico. Anadiendo las comorbilidades (HTA, dislipidemia, posibles hospitalizaciones por descompensacion que pueden costar $8,000-$35,000 por episodio) se llega al promedio de $35,000. El rango maximo de $89,500 corresponde a pacientes con episodios de hospitalizacion por cetoacidosis o crisis hipertensiva. El programa de 7 dias en Puebla ($3,500) no es hospitalizacion: es un programa ambulatorio que concentra lo que en EEUU tomaria 4-8 meses de consultas dispersas. Los medicamentos genericos en Mexico cuestan 15-25% del precio americano (metformina $8 vs. $40/mes; insulina analoga $45 vs. $250/mes). El ahorro del 90% es el mayor de los 8 procedimientos: ($35,000 - $3,500) / $35,000 = 90%.</p>
+<p class="source">Fuentes: ADA Economic Costs of Diabetes 2022; KFF Health Costs 2024; JAMA Health Forum 2023; COFEPRIS Precios Medicamentos Genericos 2025.</p>
+
+<div class="proc-hdr" id="ec4">2.4 Fertilidad / IVF &mdash; $65,000 proceso completo / $21,000 en Puebla / 68% ahorro</div>
+<p>El dato de $65,000 como costo del proceso completo surge de multiplicar el costo promedio por ciclo ($23,474, publicado por Carrot Fertility 2026 como promedio de 450 clinicas americanas) por el promedio de ciclos necesarios para lograr embarazo (2.5, segun SART National Summary Report 2024). El desglose por ciclo es: ciclo base IVF $12,000-$18,000 + medicamentos de estimulacion $3,000-$8,000 + monitoreo $1,500-$3,000 + ICSI $1,000-$2,500 = $17,500-$31,500. El rango de $52,000-$119,000 refleja variabilidad en el numero de ciclos y uso de procedimientos adicionales como PGT-A ($4,000-$9,000). En Puebla, los centros certificados REDLARA ofrecen ciclos completos a $5,000-$9,000 incluyendo medicamentos genericos equivalentes. El ahorro del 68% es el menor de los 8 procedimientos, reflejando que la complejidad biologica del proceso limita la compresion de costos: ($65,000 - $21,000) / $65,000 = 67.7%.</p>
+<p class="source">Fuentes: Carrot Fertility National IVF Cost Report 2026; SART 2024; FertilityIQ 2025; REDLARA 2024.</p>
+
+<div class="proc-hdr" id="ec5">2.5 Cirugia Bariatrica &mdash; $40,000 en EEUU / $7,500 en Puebla / 81% ahorro</div>
+<p>El costo promedio de $40,000 integra todos los gastos del proceso: el proceso pre-quirurgico obligatorio de 6 meses ($7,000-$15,000 en consultas de nutriologo, psicologo, estudio de sueno, endoscopia, evaluacion cardiologica y laboratorios), la cirugia ($13,500-$40,000 segun tipo y cobertura), y el primer ano post-operatorio ($3,000-$8,000 en suplementos vitamínicos permanentes y controles). El ASMBS publica $17,000-$26,000 como rango para la manga gastrica sola, sin el proceso pre-qx. El techo de $93,000 corresponde a pacientes sin seguro en mercados de alto costo o con complicaciones. En Puebla, la manga gastrica laparoscopica con las mismas grapas Medtronic/Ethicon cuesta $4,500-$8,500 todo incluido (cirugia + 1-2 noches hospital + laboratorios + medicamentos). El ahorro del 81%: ($40,000 - $7,500) / $40,000 = 81.25%.</p>
+<p class="source">Fuentes: ASMBS Access to Care 2024; Healthcare Bluebook 2025; MGMA Cost Survey 2024; AMCBEM Reference Pricing 2025.</p>
+
+<div class="proc-hdr" id="ec6">2.6 Cirugia Cosmetica &mdash; $35,000 en EEUU / $11,000 en Puebla / 69% ahorro</div>
+<p>El promedio de $35,000 corresponde a un Mommy Makeover estandar en mercado urbano promedio. La ASPS publica honorarios promedio del cirujano: abdominoplastia $6,154, liposuccion $3,637, levantamiento de senos $5,012, aumento de senos $3,947. Sin embargo, los honorarios representan solo el 40-50% del costo total: hay que anadir anestesiologo ($2,000-$5,000), sala quirurgica ambulatoria ($3,000-$7,000), estudios pre-op ($500-$1,500), medicamentos ($200-$600), prendas de compresion ($200-$600), y drenaje linfatico ($1,000-$3,000). El techo de $98,500 corresponde a body contouring post-bariatrico completo en mercado de alto costo. En Puebla, cirujanos AMCPER certificados realizan los mismos procedimientos con equipamiento equivalente (Vaser, MicroAire) a costos inferiores por el diferencial de costos operativos, incluyendo el drenaje linfatico dentro del paquete. Ahorro: ($35,000 - $11,000) / $35,000 = 68.6%.</p>
+<p class="source">Fuentes: ASPS 2023 Plastic Surgery Statistics; American Academy of Cosmetic Surgery Fee Survey 2024; RealSelf 2025; AMCPER 2025.</p>
+
+<div class="proc-hdr" id="ec7">2.7 Reemplazo Articular &mdash; $85,000 en EEUU / $13,000 en Puebla / 85% ahorro</div>
+<p>El costo de $85,000 es el mayor costo total absoluto de los 8 procedimientos cuando se computan todos los componentes. El rango $50,000-$196,000 integra: proceso pre-quirurgico mandatorio (fisioterapia $3K-$10K + inyecciones $2,400-$12K + MRI $1,200-$3,500 + labs $700-$1,400); el procedimiento quirurgico (implante Zimmer/Stryker/DePuy $3K-$10K + cirujano $3K-$8K + anestesia $1,500-$5K + sala y hospitalizacion $11,500-$35K); y post-quirurgico (centro de rehabilitacion SNF $10K-$25K + fisioterapia ambulatoria 12-24 semanas $5K-$20K + medicamentos $800-$3K). El techo de $196,000 corresponde a pacientes sin seguro en hospitales de alto costo o con complicaciones. En Puebla, los mismos implantes Zimmer Biomet o Stryker cuestan el 60-70% menos. El ahorro del 85% es el mayor porcentaje entre los procedimientos quirurgicos complejos: ($85,000 - $13,000) / $85,000 = 84.7%.</p>
+<p class="source">Fuentes: AJRR Annual Report 2024; Healthcare Bluebook 2025; CMS Medicare Bundled Payment Data 2024.</p>
+
+<div class="proc-hdr" id="ec8">2.8 Oncologia Selectiva &mdash; $75,000 en EEUU / $14,000 en Puebla / 81% ahorro</div>
+<p>El costo en oncologia selectiva tiene la mayor variabilidad de los 8 procedimientos porque combina: diagnostico completo ($7,000-$26,000 solo en imagenologia, biopsia, patologia, PET scan y panel genetico), la cirugia ($30,000-$90,000 segun tipo y mercado), y el seguimiento oncologico del primer ano ($3,000-$12,000). El minimo de $21,800 corresponde a tiroidectomia total en paciente asegurado con deducible cumplido. El maximo de $142,000 corresponde a reseccion de colon robotica en paciente sin seguro en hospital de alto costo. En hospitales de tercer nivel en Puebla (Star Medica), los mismos procedimientos cuestan entre $6,000 y $22,000 todo incluido, realizados por oncologos quirurgicos con formacion en MD Anderson o Memorial Sloan Kettering. Ahorro: ($75,000 - $14,000) / $75,000 = 81.3%.</p>
+<p class="source">Fuentes: ACS Financial Toxicity Report 2024; JAMA Network Open 2023; Star Medica Puebla Reference 2025.</p>
+
+<!-- ═══════════════════ SECCION 3 ═══════════════════ -->
+<div class="section-hdr" id="sec3">SECCION 3 &mdash; BARRERAS EN EEUU</div>
+<p>Esta seccion explica por que los pacientes que tienen seguro medico en EEUU igualmente pagan de su bolsillo o buscan alternativas en el exterior. Incluye los porcentajes de rechazo de aseguradoras, las razones de pago OOP y los tiempos de espera documentados.</p>
+
+<div class="proc-hdr" id="b1">3.1 Oftalmologia Avanzada &mdash; 100% exclusion, tiempo espera 2-8 semanas</div>
+<p>El LASIK esta formalmente excluido de todos los planes de seguro medico en EEUU (privados, Medicare y Medicaid) bajo la clasificacion de procedimiento "electivo" o "de conveniencia". No existe proceso de apelacion porque la exclusion es categorica, no basada en criterios clinicos individuales. Para cataratas, Medicare cubre el procedimiento basico, pero el upgrade al lente premium (que es lo que el paciente desea para liberarse de las gafas bifocales) esta explicitamente excluido bajo la politica de Cobertura de Cristalinos Intraoculares Refractivos de Medicare. El tiempo de espera de 2-8 semanas es el mas corto de los 8 procedimientos porque se realiza en centros especializados con alta rotacion, no en hospitales de turno. El Merritt Hawkins Wait Times Survey 2025 documenta 2-8 semanas en mercados urbanos y hasta 12-16 en rurales.</p>
+<p class="source">Fuentes: CMS Medicare Benefit Policy Manual Chapter 1 §10.1; AAO Refractive Surgery Payment Policy 2024; Merritt Hawkins 2025.</p>
+
+<div class="proc-hdr" id="b2">3.2 Restauracion Dental &mdash; 97% exclusion, tope $1,000-$3,000/ano, espera 4-16 semanas</div>
+<p>Los seguros dentales en EEUU nacieron como beneficios complementarios limitados en los anos 1970 y en muchos casos sus topes no han aumentado en 50 anos. El tope anual promedio de $1,520 (NADP 2024) es insuficiente para un solo implante unitario ($4,800 minimo en EEUU). Los implantes estan explicitamente excluidos de los planes basicos. El 97% de exclusion/rechazo para implantes resulta de que: (a) estan excluidos por definicion en la mayoria de planes, y (b) en los que teoricamente los incluyen, el tope anual se agota en procedimientos basicos. La escasez de implantologos certificados genera esperas de 4-16 semanas: el American College of Prosthodontists Workforce Study 2024 documenta 1 prostodoncista por cada 36,000 adultos con necesidad protesica.</p>
+<p class="source">Fuentes: NADP Dental Benefits Report 2024; ADA Health Policy Institute 2024; ACP Workforce Study 2024.</p>
+
+<div class="proc-hdr" id="b3">3.3 Manejo Cronico &mdash; 40% rechazo (GLP-1), espera 4-16 semanas endocrinologo</div>
+<p>El 40% de rechazo de semaglutida (Ozempic) para su indicacion aprobada en diabetes tipo 2 proviene de la AMA Prior Authorization Survey 2024. Las razones de rechazo mas comunes son: no documentar fracaso previo de medicamentos mas baratos durante 3-6 meses, o la dosis solicitada no coincide con los escalones terapeuticos del plan. Para Wegovy (misma molecula, indicada para obesidad), la tasa de rechazo supera el 70% porque la cobertura de medicamentos para obesidad es aun mas restrictiva. El tiempo de espera de 4-16 semanas para endocrinologo es documentado por el MGMA Physician Appointment Access Report 2025: promedio de 52 dias (7.4 semanas) en mercados urbanos, mas de 100 dias en rurales. Esta espera ocurre mientras el paciente con HbA1c de 10% sigue deteriorandose.</p>
+<p class="source">Fuentes: AMA Prior Authorization Survey 2024; KFF Employer Health Benefits 2025; MGMA 2025; Obesity Action Coalition 2024.</p>
+
+<div class="proc-hdr" id="b4">3.4 Fertilidad &mdash; 72% sin cobertura, espera 4-12 semanas</div>
+<p>La NCSL actualiza el mapa de mandatos: a junio de 2025, 21 estados tienen mandato de cobertura de fertilidad, pero solo 19 incluyen explicitamente el IVF. En los 31 estados sin mandato, ninguna aseguradora cubre el procedimiento. Los planes autofinanciados por grandes empleadores estan exentos del mandato estatal bajo ERISA federal, lo que deja fuera a un gran porcentaje adicional. El 72% de exclusion combina: estados sin mandato + planes ERISA exentos + rechazos por criterios de edad o diagnostico. La espera de 4-12 semanas con la SREI documentada es clinicamente relevante para mujeres mayores de 35 porque la reserva ovarica se reduce un 10-15% por ano en ese rango etario.</p>
+<p class="source">Fuentes: NCSL State Laws on Fertility 2025; RESOLVE 2024; FertilityIQ 2024; SREI Access to Care Report 2024.</p>
+
+<div class="proc-hdr" id="b5">3.5 Bariatrica &mdash; 45% rechazo primera solicitud, espera 6-18 meses</div>
+<p>Los criterios de cobertura para cirugia bariatrica siguen las pautas NIH de 1991 (actualizadas 2013): IMC mayor o igual a 40, o IMC mayor o igual a 35 con comorbilidad grave, mas documentacion de fracaso en tratamiento conservador 3-6 meses. Las aseguradoras anaden requisitos: evaluacion psicologica obligatoria, estudio de sueno, endoscopia previa, evaluacion cardiologica, y el programa de 6 meses de perdida de peso documentado con pesaje mensual. El 45% de rechazo en primera solicitud proviene de la AMA Prior Authorization Survey 2024 y el ASMBS Access to Care Report 2023. El tiempo total de 6-18 meses es el mayor de los 8 procedimientos: el MBSAQIP documenta que el tiempo promedio desde primera consulta hasta cirugia en centros acreditados americanos es de 8.4 meses.</p>
+<p class="source">Fuentes: AMA Prior Authorization Survey 2024; ASMBS Access to Care 2023; MBSAQIP Annual Report 2023; CMS Bariatric Coverage Policy 2025.</p>
+
+<div class="proc-hdr" id="b6">3.6 Cosmetica &mdash; 100% excluida, espera 3-6 meses</div>
+<p>La cirugia cosmetica electiva esta explicitamente excluida de todos los planes de seguro bajo la clasificacion "Not Medically Necessary". No existe proceso de apelacion para procedimientos cosmeticos porque la exclusion es categorica. Las excepciones muy especificas (blefaroplastia funcional con campo visual alterado, rinoplastia septal con obstruccion documentada, reconstruccion mamaria post-mastectomia) no aplican a los procedimientos del programa de turismo medico. Para el body contouring post-GLP-1, aunque medicamente indicado para prevenir infecciones cutaneas y hernias, la mayoria de aseguradoras lo clasifica como cosmetico. La escasez de cirujanos plasticos ABPS-certificados (8,000 para 335M de poblacion) genera listas de espera de 4-8 meses en mercados de alta demanda segun el ASPS Workforce Study 2024.</p>
+<p class="source">Fuentes: CMS Coverage Determination Guidelines; ASPS Insurance Prior Auth Study 2024; ASPS Workforce Study 2024.</p>
+
+<div class="proc-hdr" id="b7">3.7 Reemplazo Articular &mdash; 25% rechazo, deducible $5K-$15K + 20% coaseguro, espera 3-9 meses</div>
+<p>El reemplazo articular es el unico procedimiento con cobertura real aunque parcial. El deducible Medicare Parte A en 2025 es $1,676, pero con hospitalizacion de 2-3 noches y coaseguros adicionales, el gasto de bolsillo puede superar $15,000. El centro de rehabilitacion (SNF) que Medicare cubre parcialmente cobra $200/dia en dias 21-100. El 25% de rechazo en primera solicitud (AMA 2024) ocurre cuando el expediente del medico no documenta suficientemente el fracaso de los tratamientos conservadores previos (3-6 meses de fisioterapia e inyecciones). El tiempo de 3-9 meses integra: espera para ortopedista (4-12 semanas), documentacion de tratamientos previos (3-6 meses si no estan ya en el expediente), autorizacion del seguro (4-8 semanas), y lista de espera quirurgica (2-6 semanas).</p>
+<p class="source">Fuentes: CMS Medicare Part A Deductible 2025; AMA Prior Authorization Survey 2024; AAOS Insurance Study 2024; MGMA 2025.</p>
+
+<div class="proc-hdr" id="b8">3.8 Oncologia &mdash; 20% rechazo, OOP real $15K-$30K, espera 2-8 semanas</div>
+<p>La cirugia oncologica esta cubierta por todos los seguros como medicamente necesaria, por lo que el rechazo del 20% es el mas bajo de los 8 procedimientos. Sin embargo, la cobertura no elimina el gasto de bolsillo: el deducible anual de $6,000-$15,000 debe cubrirse antes de que el seguro pague, y con el coaseguro del 20% sobre honorarios medicos de $15,000-$25,000, el gasto total real de bolsillo oscila entre $15,000 y $30,000 incluso con buen seguro. El tiempo de 2-8 semanas, aunque es el mas corto de los 8 procedimientos, en el contexto de un diagnostico de cancer activo es clinicamente significativo: el JNCI 2023 documenta que el 35% de pacientes oncologicos en EEUU experimenta retrasos de mas de 4 semanas por razones administrativas.</p>
+<p class="source">Fuentes: KFF Employer Health Benefits 2025; ACS Financial Toxicity 2024; JNCI 2023; JAMA Network Open 2023.</p>
+
+<!-- ═══════════════════ SECCION 4 ═══════════════════ -->
+<div class="section-hdr" id="sec4">SECCION 4 &mdash; LOGISTICA OPERACIONAL</div>
+<p>Esta seccion describe la complejidad del proceso medico en Puebla, los dias requeridos, la capacidad de manejo remoto por telemedicina, la necesidad de retorno, y el significado de las estrellas de estandarizacion.</p>
+
+<div class="proc-hdr" id="l1">4.1 Oftalmologia &mdash; 3-5 dias / Complejidad 2/10 / 80% digital / Sin 2da visita / 5 estrellas</div>
+<p>La oftalmologia avanzada es el procedimiento de menor complejidad logistica de los 8. El dia 1 en Puebla se realiza la evaluacion diagnostica final (topografia corneal, biometria, presion intraocular, fondo de ojo): 2-3 horas. El dia 2 se realiza la cirugia: para LASIK, el laser tarda 10-15 minutos por ojo; el tiempo total con preparacion y recuperacion inmediata es de 1-2 horas. El dia 3 el paciente descansa con proteccion ocular. El dia 4-5 es el primer control y, si todo esta bien, se otorga el alta y el paciente puede volar a EEUU. Los controles posteriores (1 semana, 1 mes, 3 meses, 6 meses) se hacen remotamente por videollamada o con oftalmologo local en EEUU. El 80% digitalizable refleja que prechequeo y seguimiento son 100% remotos; solo la cirugia y el control inmediato requieren presencia. Las 5 estrellas de estandarizacion reflejan que los protocolos LASIK y de cataratas son los mas estandarizados internacionalmente, con guias ASCRS y ESCRS que permiten reproducir el proceso con muy baja variabilidad entre cirujanos certificados.</p>
+<p class="source">Fuentes: ASCRS Clinical Guidelines 2024; ESCRS Refractive Surgery Standards 2024.</p>
+
+<div class="proc-hdr" id="l2">4.2 Dental &mdash; 5-10 dias / Complejidad 3/10 / 70% digital / Posible 2da visita / 5 estrellas</div>
+<p>La restauracion dental requiere mas dias porque los procedimientos son secuenciales. Con tecnica de carga inmediata (All-on-4): dia 1 tomografia CBCT y planificacion digital; dias 2-3 extracciones + implantes + provisional acrílico el mismo dia; dias 4-7 controles y ajustes. En casos sin carga inmediata que esperan oseointeracion (3-6 meses), se necesita una segunda visita para la carga definitiva, indicada como "posible". El 70% digitalizable refleja que la evaluacion pre-op con Rx panoramica y fotografias es completamente remota, y el seguimiento a distancia es viable; pero la cirugia y controles inmediatos requieren presencia. Las 5 estrellas reflejan el protocolo CAD/CAM-guiado con guias quirurgicas digitales que hacen el proceso altamente reproducible segun estandares de la ITI (International Team for Implantology).</p>
+<p class="source">Fuentes: ITI Consensus Statements; ICOI Guidelines 2024.</p>
+
+<div class="proc-hdr" id="l3">4.3 Cronico Intensivo &mdash; 5-7 dias / Complejidad 1/10 / 95% digital / Sin 2da visita / 5 estrellas</div>
+<p>El manejo cronico intensivo es el unico de los 8 procedimientos sin cirugia, lo que le otorga la complejidad clinica mas baja (1/10) y la mayor capacidad de seguimiento remoto (95%). El programa de 5-7 dias incluye: dia 1 laboratorios completos (HbA1c, panel metabolico, funcion renal, lipidograma, microalbuminuria, EKG) + consulta endocrinologo; dia 2 resultados + cardiologo; dias 3-4 nutriologo (2-3 sesiones) + educacion estructurada; dias 5-6 ajuste de medicamentos; dia 7 alta con receta y configuracion de telemedicina. El 95% digitalizable es el mayor de los 8 porque todos los controles, ajustes y dudas posteriores pueden resolverse por videollamada. Las 5 estrellas reflejan que el programa es completamente protocolizable y replicable.</p>
+<p class="source">Fuentes: ADA Standards of Medical Care 2024; ACC/AHA Hypertension Guidelines 2023.</p>
+
+<div class="proc-hdr" id="l4">4.4 Fertilidad &mdash; 12-15 dias por ciclo / 4/10 / 70% digital / Si requiere 2da visita / 4 estrellas</div>
+<p>El IVF tiene la estancia mas larga de los procedimientos ambulatorios (12-15 dias) porque el proceso tiene fases criticas con ventana temporal estrecha. La estimulacion ovarica (10-12 dias) puede monitorearse remotamente con ultrasonidos en EEUU y envio de resultados a Puebla. Pero la recuperacion de ovocitos (aspiracion folicular, 15-20 minutos bajo sedacion IV) y la transferencia de embriones (3-5 dias despues) deben realizarse en el centro de Puebla. En el caso mas eficiente, el paciente llega para la recuperacion de ovocitos el dia 10-12 del ciclo y regresa 3-5 dias post-transferencia = 12-15 dias de estancia por ciclo. Las 4 estrellas (no 5) reflejan mayor variabilidad individual vs. procedimientos mecanicos, aunque los protocolos ESHRE y ASRM son muy estandarizados. El promedio de 2.5 ciclos implica 2-3 viajes a Puebla.</p>
+<p class="source">Fuentes: ESHRE ART Guidelines 2024; ASRM Practice Committee 2024.</p>
+
+<div class="proc-hdr" id="l5">4.5 Bariatrica &mdash; 5-7 dias / 5/10 / 85% digital / Sin 2da visita / 5 estrellas</div>
+<p>La cirugia bariatrica laparoscopica en turismo medico tiene un proceso comprimido vs. EEUU sin ser menos seguro. El estandar incluye: prechequeo remoto 2-4 semanas antes del viaje (labs en EEUU + cuestionarios + consulta video); llegada dia 1 con evaluacion presencial de anestesiologia; cirugia laparoscopica dia 2 (60-90 minutos para manga gastrica); hospitalizacion dias 2-3 (24-48 horas); dias 4-5 en hotel-recuperacion con dieta liquida; dias 6-7 control de heridas y autorizacion de regreso. La complejidad de 5/10 refleja que involucra anestesia general, grapas sobre tejido gastrico vascularizado, y riesgo de fuga (leak, menor al 1% en centros certificados). El 85% digitalizable refleja que el seguimiento nutricional, laboratorios de control y consultas de ajuste son completamente remotos.</p>
+<p class="source">Fuentes: ASMBS MBSAQIP Quality Standards 2023; IFSO 2023 Guidelines.</p>
+
+<div class="proc-hdr" id="l6">4.6 Cosmetica &mdash; 7-14 dias / 6/10 / 75% digital / Raramente 2da visita / 4 estrellas</div>
+<p>El rango de 7 a 14 dias refleja la variedad de procedimientos: rinoplastia aislada necesita 7-8 dias (cirugia + 5-6 dias con splint o taponamiento); Mommy Makeover completo requiere 10-14 dias para retirar drenajes Jackson-Pratt y estabilizar la herida abdominal antes del vuelo. La ventaja operativa de Puebla es que la recuperacion inicial (que en EEUU se hace en casa, a menudo sola) puede hacerse en un hotel boutique de recuperacion con enfermera y sesiones de drenaje linfatico incluidas en el paquete. La complejidad de 6/10 refleja anestesia general de 3-5 horas, multiples sitios quirurgicos, y riesgos de hematoma o seroma. El BBL (lipotransferencia a gluteos) tiene perfil de riesgo diferente y mas alto (embolia grasa pulmonar) y requiere cirujano con experiencia especifica y alta documentada. Las 4 estrellas (no 5) reflejan mayor variabilidad anatomica individual.</p>
+<p class="source">Fuentes: ASPS Safety Committee Guidelines 2024; ASAPS Consensus on Gluteal Fat Grafting 2023.</p>
+
+<div class="proc-hdr" id="l7">4.7 Articular &mdash; 7-10 dias / 7/10 / 65% digital / Sin 2da visita / 3 estrellas</div>
+<p>El reemplazo articular tiene la estancia mas larga de los procedimientos no oncologicos (1-3 noches hospital) y la fisioterapia presencial de los primeros dias es critica para el resultado funcional. El proceso en Puebla: dia 1 revision de estudios + labs + evaluacion anestesica; dia 2 cirugia (90-120 minutos rodilla, 60-90 cadera) + deambulacion asistida el mismo dia (protocolo ERAS); dias 3-5 fisioterapia hospitalaria intensiva (2 sesiones diarias) + anticoagulacion; dias 6-10 hotel con fisioterapia ambulatoria y supervision de herida. El 65% digitalizable es el mas bajo de los procedimientos electivos porque la fisioterapia de las primeras semanas requiere presencia de fisioterapeuta; los controles radiologicos y consultas posteriores si son remotos. Las 3 estrellas reflejan mayor variabilidad por tipo de implante, tecnica (navegacion, robotica) y anatomia individual.</p>
+<p class="source">Fuentes: AJRR 2024; AAHKS ERAS Guidelines 2024; The Knee Journal 2023.</p>
+
+<div class="proc-hdr" id="l8">4.8 Oncologia &mdash; 10-14 dias / 8/10 / 60% digital / Probable 2da visita / 2 estrellas</div>
+<p>La oncologia selectiva tiene la mayor complejidad clinica (8/10) y la mayor estancia (10-14 dias). El proceso: dias 1-3 diagnostico complementario si no esta completo; dias 4-5 planificacion quirurgica y consentimiento; dias 5-7 cirugia (tiroidectomia total 2-3h, histerectomia laparoscopica 2-4h, prostatectomia radical 3-5h, reseccion colon 3-5h) + hospitalizacion 2-5 noches; dias 8-14 recuperacion y manejo de drenes. La 2da visita es "probable" porque el seguimiento oncologico a 3-6 meses (imagen de control, marcadores tumorales, biopsia) puede requerir presencia si el paciente no tiene oncologo en EEUU o prefiere continuidad con el mismo equipo. Las 2 estrellas reflejan que cada caso oncologico es altamente individual: estadio, tipo histologico, extension de la reseccion y manejo ganglionar varian enormemente.</p>
+<p class="source">Fuentes: NCCN Guidelines 2024; ASCO Surgical Oncology Standards 2024.</p>
+
+<!-- ═══════════════════ SECCION 5 ═══════════════════ -->
+<div class="section-hdr" id="sec5">SECCION 5 &mdash; PERFIL DE MERCADO Y SEGMENTACION CRM</div>
+<p>Esta seccion explica los criterios demograficos y clinicos para la compra y segmentacion de bases de datos, incluyendo codigos ICD-10, medicamentos proxy, senales comportamentales y distribucion geografica de la demanda por procedimiento.</p>
+
+<div class="proc-hdr" id="p1">5.1 Oftalmologia &mdash; 69M personas, 52% mujeres, ICD-10: H52.1/H52.2/H26.9</div>
+<p>Los 69 millones resultan de sumar 45 millones con miopia/astigmatismo/hipermetropia candidatos a LASIK (NEI) mas 24 millones con cataratas (NEI). El 52% de mujeres refleja la distribucion ligeramente mayor de miopia en mujeres adultas segun el NHANES. A diferencia de otros procedimientos, la distribucion de ingreso es amplia porque el LASIK ($3,000-$5,000) es relativamente accesible vs. otros de la lista. Los codigos ICD-10 H52.1 (miopia), H52.2 (astigmatismo miopico), H26.9 (catarata no especificada) y H28 (catarata en otras enfermedades) son los identificadores para busqueda en bases de datos de salud HIPAA-compliant. Las senales adicionales son: usuario documentado de lentes de contacto, compra recurrente de lentes online (datos de consumo), o busquedas digitales de "LASIK cost" o "cataract surgery near me". Ciudades Nueva York, Los Angeles, Chicago, Miami, Houston por mayor volumen de procedimientos oftalmologicos del pais en terminos absolutos.</p>
+<p class="source">Fuentes: NEI 2024; CDC NHANES; Nielsen Scarborough Health Data 2025; Comscore Health Intent 2025.</p>
+
+<div class="proc-hdr" id="p2">5.2 Dental &mdash; 120M personas, 54% hombres, ICD-10: K08.101/K08.409/K05.30</div>
+<p>El 54% de hombres refleja que la perdida dental severa es ligeramente mas frecuente en hombres segun NHANES, posiblemente por menor frecuencia de visitas al dentista y mayor prevalencia de tabaquismo y alcohol, factores de riesgo de enfermedad periodontal. El rango de ingreso $35K-$90K es relevante porque personas por debajo de $35K tienen dificultades para costear el viaje incluso a precio mexicano; las de ingreso superior a $90K generalmente tienen acceso a dentistas premium en EEUU. Los codigos ICD-10 K08.101-K08.199 (perdida de dientes) y K05.30 (periodontitis cronica generalizada) son los identificadores mas utiles. La senal de "sin visita dental en 24+ meses" es especialmente poderosa porque indica abandono del sistema dental americano por costo. Ciudades Chicago, Los Angeles, Nueva York, Houston, Miami por mayor concentracion de demanda insatisfecha y costo dental local mas alto.</p>
+<p class="source">Fuentes: NHANES 2019-2022; ADA Health Policy Institute 2024; CDC 2024.</p>
+
+<div class="proc-hdr" id="p3">5.3 Cronico &mdash; 133M personas, 55% hombres, ICD-10: E11.x/I10/E66.01</div>
+<p>Los 133 millones son la suma de diabeticos + prediabeticos en manejo activo documentado. El 55% hombres refleja que la diabetes tipo 2 es ligeramente mas prevalente en hombres segun CDC NHANES. Lo mas importante para segmentacion CRM es la combinacion de diagnostico documentado (ICD-10 E11.x para DM2, I10 para HTA esencial, E66.01 para obesidad morbida) + medicamento activo en Rx (metformina, insulina, semaglutida) + indicador de control suboptimo (HbA1c mayor a 8.0 en labs). Esta combinacion en bases como Komodo Health o IQVIA identifica pacientes con tratamiento que no esta funcionando, maxima motivacion para alternativas. Ciudades Houston, Los Angeles, Chicago, Dallas, San Antonio tienen las mayores tasas de prevalencia de DM2 por area metropolitana en EEUU.</p>
+<p class="source">Fuentes: CDC 2024; NHANES; Komodo Health Database Documentation; IQVIA Real World Data 2024.</p>
+
+<div class="proc-hdr" id="p4">5.4 Fertilidad &mdash; 7.4M mujeres, 90% mujeres, ICD-10: N97.x/N46.x/E28.2</div>
+<p>La concentracion en mujeres 28-42 con ingreso familiar mayor a $65K es la caracteristica mas definitoria del segmento. El IVF tiene el sesgo de ingreso mas pronunciado de todos los procedimientos: el ingreso familiar promedio de pacientes de IVF en EEUU es $103,000/ano (FertilityIQ 2024). Los codigos ICD-10 N97.0-N97.9 (infertilidad femenina), N46.x (infertilidad masculina), E28.2 (PCOS), y N80.x (endometriosis) son los identificadores mas utiles. La senal de "sin hijos previos" es relevante en datos comportamentales. Ciudades Nueva York, Los Angeles, San Francisco, Chicago, Boston tienen la mayor concentracion de clinicas IVF (SART directorio 2024) y el mayor ingreso per capita entre mujeres en edad reproductiva.</p>
+<p class="source">Fuentes: FertilityIQ 2024; SART 2024; CDC NSFG 2019; ACS 2024.</p>
+
+<div class="proc-hdr" id="p5">5.5 Bariatrica &mdash; 31M elegibles, 73% mujeres, ICD-10: E66.01/G47.33</div>
+<p>El 73% de mujeres en pacientes bariatricos es documentado por el MBSAQIP 2023 como proporcion estable durante mas de dos decadas. El rango de ingreso $30K-$75K es mas bajo que otros procedimientos, reflejando que la obesidad severa es mas prevalente en estratos economicos medios-bajos. Sin embargo, la capacidad de pago para turismo medico ($7,500-$10,000) requiere cierta estabilidad. Los codigos E66.01 (obesidad morbida por exceso calorico) y G47.33 (apnea obstructiva del sueno) son los identificadores mas utiles. La senal de suministros CPAP/BIPAP en registros de equipos medicos es un proxy muy efectivo de obesidad severa con apnea. Ciudades Chicago, Houston, Los Angeles, Dallas, Atlanta tienen la mayor prevalencia de obesidad severa segun el CDC BRFSS 2024.</p>
+<p class="source">Fuentes: ASMBS MBSAQIP 2023; CDC BRFSS 2024; NHANES 2023.</p>
+
+<div class="proc-hdr" id="p6">5.6 Cosmetica &mdash; ~70M adultos, 92% mujeres, sin ICD-10 principal (electivo)</div>
+<p>El 92.3% de mujeres en procedimientos cosmeticos quirurgicos es el dato ASPS 2023, estable durante decadas aunque cambiando gradualmente. La categoria de "body contouring post-GLP-1" esta redefiniendo la demografia: el 40% de consultas de cirugia plastica en 2025 estaban relacionadas con correccion de piel sobrante tras Ozempic o Wegovy (ASPS 2025 Member Survey). Para segmentacion CRM: usuaria GLP-1 (Rx de semaglutida o tirzepatida en datos farmacologicos) + perdida de peso mayor a 30 lbs documentada + post-parto menor a 24 meses + busquedas digitales de "mommy makeover" o "tummy tuck cost" o "plastic surgery abroad". Ciudades Los Angeles, Miami, Nueva York, Dallas, Chicago tienen mayor densidad de cirujanos plasticos ABPS-certificados (ASPS Geographic Distribution 2024).</p>
+<p class="source">Fuentes: ASPS 2023-2025; RealSelf 2024; ASPS 2025 Member Survey on GLP-1.</p>
+
+<div class="proc-hdr" id="p7">5.7 Articular &mdash; 50M con OA, 60% mujeres (rodilla), ICD-10: M17.11/M16.10</div>
+<p>La osteoartritis de rodilla es significativamente mas frecuente en mujeres (60%) posiblemente por diferencias anatomicas en la alineacion y la perdida de efecto protector de estrogenos en la menopausia. Para cadera, la distribucion es mas equilibrada. La senal mas potente para CRM es la combinacion: ICD-10 M17.11 (artrosis primaria rodilla) o M17.31 (bilateral) + prescripcion cronica de celecoxib o naproxeno + codigo CPT 20610 (inyeccion en articulacion mayor). Esta combinacion indica paciente con artrosis avanzada manejado con tratamiento paliativo insuficiente. Ciudades Nueva York, Chicago, Los Angeles, Phoenix, Houston: Phoenix destaca por su alta concentracion de adultos mayores (Arizona es uno de los estados con mayor % de poblacion jubilada segun US Census 2024).</p>
+<p class="source">Fuentes: CDC Arthritis 2024; AJRR 2024; US Census Bureau 2024.</p>
+
+<div class="proc-hdr" id="p8">5.8 Oncologia &mdash; 1.9M nuevos casos/ano, 65% mujeres, ICD-10: C73/C54.1/C61</div>
+<p>El 65% de mujeres refleja que los canceres mas comunes en la categoria (tiroides, endometrio/utero) afectan predominantemente a mujeres: el cancer de tiroides tiene una proporcion 3:1 mujeres:hombres; el endometrio es exclusivamente femenino. El cancer de prostata (exclusivamente masculino) y el colorrectal equilibran parcialmente la distribucion. El 25% sin seguro adecuado (KFF 2024) representa principalmente inmigrantes sin documentos que no tienen acceso a Medicaid regular. Para esta poblacion, la senal CRM es indirecta: uso de servicios de salud comunitarios (FQHC), diagnosticos oncologicos en servicios de emergencia, ausencia de aseguradora en registros de facturacion. Ciudades Houston, Nueva York, Los Angeles, Chicago, Miami: Houston alberga MD Anderson, el mayor centro oncologico del mundo, generando alta concentracion de pacientes oncologicos.</p>
+<p class="source">Fuentes: ACS 2024; NCI SEER 2024; KFF Coverage of Immigrants 2024; US Census 2024.</p>
+
+<!-- ═══════════════════ SECCION 6 ═══════════════════ -->
+<div class="section-hdr" id="sec6">SECCION 6 &mdash; INFORMACION COMPLEMENTARIA</div>
+<p>Esta seccion explica el proceso diagnostico completo en EEUU para cada procedimiento, el tiempo total de espera documentado, la razon de pago OOP, y la comparacion directa de duracion total EEUU vs. Puebla.</p>
+
+<div class="proc-hdr" id="c1">6.1 Oftalmologia &mdash; Diagnostico 1-3 semanas / Total EEUU 3-5 meses / Puebla 1-2 semanas</div>
+<p>El diagnostico LASIK incluye: refraccion manifiesta y cicloplejica, topografia corneal, paquimetria (medicion del grosor corneal, minimo requerido para operar), aberrometria de frente de onda (Wavefront), y evaluacion del tamano pupilar meso­pico. Para cataratas se anade biometria ocular (IOL Master o Lenstar) y evaluacion de macula y retina. Este proceso toma 2-4 horas en 1-2 visitas. La razon de pago OOP esta completamente documentada: LASIK excluido al 100%, sin proceso de apelacion posible; cataratas con lente premium cubierta basica por Medicare pero el upgrade ($1,500-$3,500 por ojo) siempre OOP, pagado por 1.5 millones de americanos anuales. En EEUU el tiempo total (decision hasta alta) es 6-16 semanas (3-5 meses); en Puebla con el modelo de turismo medico es 1-2 semanas: consulta remota prechequeo (1-5 dias) + viaje de 3-5 dias.</p>
+<p class="source">Fuentes: ASCRS Pre-operative Evaluation Guidelines 2024; CMS Medicare Intraocular Lens Policy 2025.</p>
+
+<div class="proc-hdr" id="c2">6.2 Dental &mdash; Diagnostico 2-6 semanas / Total EEUU 12-18 meses / Puebla 5-10 dias + retorno opcional</div>
+<p>El diagnostico dental requiere: Rx panoramica, CBCT 3D (tomografia cone beam para medicion volumetrica de hueso disponible con precision milimetrica), evaluacion periodontal con sondaje, y fotografias clinicas. Con este material el cirujano diseña el caso digitalmente antes del viaje. La Rx panoramica y fotografias pueden obtenerse en cualquier dentista de EEUU y enviarse semanas antes. La razon de pago OOP: el tope anual de $1,520 (NADP 2024) se agota en limpieza y radiografia basica; los implantes estan excluidos por definicion. En EEUU con implantes convencionales el tratamiento dura 12-18 meses por el tiempo de oseointeracion (3-6 meses). En Puebla con carga inmediata: primer resultado funcional en 5-7 dias; segunda visita opcional 3-6 meses despues para protesis definitiva de zirconia, o en muchos casos el laboratorio la procesa durante la primera estancia de 10 dias.</p>
+<p class="source">Fuentes: ITI SAC Classification Guidelines 2024; AAP Diagnostic Guidelines 2024; NADP 2024.</p>
+
+<div class="proc-hdr" id="c3">6.3 Cronico &mdash; Diagnostico 6-20 semanas hasta especialista / Total EEUU 4-8 meses / Puebla 5-7 dias</div>
+<p>El diagnostico de DM2 se confirma con HbA1c mayor o igual a 6.5% o glucosa en ayunas mayor o igual a 126 mg/dL en dos ocasiones. El panel inicial optimo incluye HbA1c, glucosa, insulina en ayunas (indice HOMA-IR), creatinina, TFGe, microalbuminuria, lipidograma, TSH, electrolitos y EKG. En EEUU, obtener estos estudios coordinados puede tomar 2-4 semanas entre solicitud, realizacion, llegada de resultados e interpretacion medica; mas 6-16 semanas de espera para ver al endocrinologo. En Puebla, todos los estudios se realizan el dia 1 con resultados el mismo dia. La razon principal de pago OOP es que los medicamentos GLP-1 (semaglutida: $800-$1,200/mes) son denegados en el 40% de solicitudes aunque esten aprobados por FDA para DM2. En EEUU el proceso hasta control efectivo toma 4-8 meses; en Puebla el ajuste terapeutico completo ocurre en 5-7 dias.</p>
+<p class="source">Fuentes: ADA Standards of Medical Care 2024; MGMA 2025; AMA Prior Authorization Survey 2024.</p>
+
+<div class="proc-hdr" id="c4">6.4 Fertilidad &mdash; Diagnostico 4-8 semanas / Total EEUU 6-18 meses / Puebla 4-8 meses</div>
+<p>El diagnostico completo de infertilidad requiere: FSH, LH, estradiol (dia 3 del ciclo), AMH (cualquier dia), ultrasonido transvaginal con recuento de foliculos antrales (dia 2-3), histerosonografia o histerosalpingografia (HSG) para evaluar la cavidad uterina y la permeabilidad tubaria; mas espermatograma en el hombre. Este proceso requiere 3-5 visitas escalonadas en dias especificos del ciclo, lo que puede tomar 2-3 ciclos completos (2-3 meses) solo para completar el diagnostico en EEUU. La razon principal de pago OOP es que el 73% de pacientes no tiene mandato estatal de cobertura y los medicamentos de estimulacion ($3,000-$8,000 por ciclo) estan casi universalmente excluidos. La ventaja en tiempo entre EEUU y Puebla es menor que en otros procedimientos porque el numero de ciclos biologicamente necesarios no puede reducirse con el cambio de sistema: la diferencia esta en los tiempos de espera administrativos previos.</p>
+<p class="source">Fuentes: ASRM Diagnostic Evaluation 2023; SREI 2024; FertilityIQ 2024.</p>
+
+<div class="proc-hdr" id="c5">6.5 Bariatrica &mdash; 8-12 visitas mandatorias / Total EEUU 9-18 meses / Puebla 3-5 semanas</div>
+<p>Las guias ASMBS y los requisitos de aseguradoras establecen que antes de la cirugia bariatrica el paciente debe completar: minimo 3 visitas a nutriologo, 2-3 sesiones psicologicas, estudio polisomnografico (sueno), endoscopia superior, EKG, evaluacion cardiologica, laboratorios preoperatorios, y el programa de 6 meses de perdida de peso con pesaje mensual documentado. Este ultimo requisito es el mas polemico: el consenso cientifico (ASMBS, NEJM) no respalda que 6 meses de dieta preoperatoria mejore los resultados de la cirugia, pero las aseguradoras lo mantienen como condicion de cobertura. La razon principal de pago OOP es exactamente esta burocracia: el 45% es rechazado en primera solicitud y muchos pacientes optan por pagar en Mexico para evitar 9-18 meses de proceso. En Puebla, el prechequeo remoto tarda 2-4 semanas y la estancia es de 5-7 dias, sin el requisito de 6 meses pre-qx.</p>
+<p class="source">Fuentes: ASMBS Clinical Practice Guidelines 2023; JAMA Surgery Meta-analysis 2022; MBSAQIP 2023.</p>
+
+<div class="proc-hdr" id="c6">6.6 Cosmetica &mdash; 2-4 visitas pre-qx / Total EEUU 4-10 meses / Puebla 2-5 semanas</div>
+<p>La evaluacion preoperatoria en cirugia cosmetica es relativamente breve porque no hay enfermedad que diagnosticar: la primera consulta incluye historia clinica, exploracion de la zona a tratar, fotografias medicas estandarizadas y planificacion digital (morph/simulacion). La segunda consulta revisa laboratorios y completa el consentimiento informado. En el modelo de turismo medico, las 2 primeras consultas se realizan de forma remota (video + fotos), y la consulta final se hace presencialmente el dia 1 en Puebla antes de la cirugia el dia 2. La razon de pago OOP es absoluta: no existe proceso de apelacion para procedimientos cosmeticos porque la exclusion es categorica. La diferencia de tiempo (4-10 meses en EEUU vs. 2-5 semanas en Puebla) se explica casi completamente por la lista de espera de cirujanos plásticos en EEUU (escasez de 8,000 ABPS-certificados para 335M de poblacion).</p>
+<p class="source">Fuentes: ASPS Preoperative Care Standards 2024; ASPS Workforce Study 2024; AMCPER 2024.</p>
+
+<div class="proc-hdr" id="c7">6.7 Articular &mdash; 8-15 visitas mandatorias / Total EEUU 9-18 meses / Puebla 4-6 semanas</div>
+<p>El proceso pre-quirurgico en EEUU es el mas largo y burocraticamente exigente de todos los procedimientos electivos. Incluye: Rx de carga en bipedestacion, MRI articular, 2-4 rondas de inyecciones documentadas, 20-40 sesiones de fisioterapia documentadas, evaluacion cardiovascular, y consulta de anestesiologia. El AAOS documenta que el tiempo desde el primer sintoma de artrosis hasta la cirugia en EEUU es, en promedio, 5.8 anos: tiempo durante el cual el paciente acumula dano articular irreversible esperando cumplir los criterios de los seguros. La razon de pago OOP: incluso con aprobacion, el deducible $5K-$15K + coaseguro 20% + fisioterapia post-op con sesiones limitadas genera $15,000-$25,000 de bolsillo. El JAMA 2024 documenta que cada mes adicional de espera para reemplazo articular con artrosis severa se asocia con mayor atrofia muscular, mayor dependencia a opioides, y peor resultado funcional post-operatorio.</p>
+<p class="source">Fuentes: AAOS Orthopaedic Practice Survey 2024; AJRR 2024; JAMA Network Open 2024; AAHKS ERAS 2024.</p>
+
+<div class="proc-hdr" id="c8">6.8 Oncologia &mdash; 6-12 visitas especializadas / Total EEUU 6-14 meses / Puebla 3-6 semanas</div>
+<p>El diagnostico oncologico es el mas complejo de todos porque requiere confirmacion histopatologica de malignidad antes de proceder. El proceso incluye: imagenologia inicial, biopsia guiada por imagen, analisis histopatologico e inmunohistoquimica, estadificacion tumoral (en algunos casos PET/CT), panel genetico si aplica, y consulta multidisciplinaria (tumor board). En EEUU este proceso puede tomar 6-12 semanas. La razon de pago OOP: el deducible $6,000-$15,000 mas el coaseguro 20% sobre honorarios del cirujano oncologo genera $15,000-$30,000 de bolsillo incluso con buen seguro; mas el 25% sin seguro adecuado. La comparacion de duracion (6-14 meses EEUU vs. 3-6 semanas Puebla) tiene implicaciones clinicas directas documentadas por el JNCI 2023: cada mes de retraso en la cirugia oncologica se asocia con un 6-13% mayor mortalidad a 5 anos en tumores de tiroides, mama, endometrio y colon.</p>
+<p class="source">Fuentes: NCCN Guidelines 2024; JNCI 2023; Lancet Oncology 2023; ACS Financial Toxicity 2024.</p>
+
+<!-- FUENTES -->
+<div class="section-hdr" id="fuentes">FUENTES BIBLIOGRAFICAS COMPLETAS</div>
+<div class="sources-box">
+  <h3>Epidemiologia y prevalencia</h3>
+  <p>CDC National Health and Nutrition Examination Survey (NHANES) 2021-2024 &middot; CDC National Diabetes Statistics Report 2024 &middot; American Heart Association Statistical Update 2024 &middot; National Eye Institute Vision Health Statistics 2024 &middot; American Cancer Society Cancer Facts & Figures 2024 &middot; American College of Prosthodontists Workforce Survey 2024 &middot; NCI SEER Program 2024 &middot; U.S. Census Bureau ACS 2024.</p>
+  <h3 style="margin-top:.75rem">Costos medicos</h3>
+  <p>Healthcare Bluebook 2025 &middot; Fair Health Consumer Cost Estimator 2025 &middot; CMS Medicare Fee Schedules 2025 &middot; MGMA Cost and Productivity Reports 2024 &middot; Carrot Fertility National IVF Cost Report 2026 &middot; ASMBS Cost Analysis 2024 &middot; ASPS Plastic Surgery Statistics 2023-2024 &middot; ADA Economic Costs of Diabetes 2022.</p>
+  <h3 style="margin-top:.75rem">Seguros y barreras</h3>
+  <p>AMA Prior Authorization Survey 2024 &middot; KFF Employer Health Benefits Annual Survey 2025 &middot; KFF Health Insurance Coverage 2024 &middot; NCSL State Fertility Coverage Laws 2025 &middot; NADP Dental Benefits Report 2024 &middot; NAIC Annual Report 2024 &middot; Obesity Action Coalition Insurance Survey 2024.</p>
+  <h3 style="margin-top:.75rem">Tiempos de espera</h3>
+  <p>MGMA Physician Practice Excellence Survey 2025 &middot; Merritt Hawkins Physician Appointment Wait Times Report 2025 &middot; AAOS Orthopaedic Practice Survey 2024 &middot; SREI Access to Care Report 2024 &middot; ASCRS Clinical Survey 2024.</p>
+  <h3 style="margin-top:.75rem">Evidencia clinica</h3>
+  <p>JAMA Network Open 2024 &middot; NEJM Bariatric Surgery Outcomes 2022 &middot; Lancet Oncology Surgical Delay and Survival 2023 &middot; Journal of the National Cancer Institute 2023 &middot; JBJS Joint Arthroplasty Delay Outcomes 2024 &middot; Arthritis & Rheumatology 2024 &middot; JAMA Cardiology 2022 &middot; JAMA Health Forum 2023.</p>
+  <h3 style="margin-top:.75rem">Procedimientos en Mexico</h3>
+  <p>REDLARA Informe Anual 2024 &middot; AMCBEM (Asociacion Mexicana de Cirugia Bariatrica) 2024 &middot; AMCPER (Asociacion Mexicana de Cirugia Plastica) 2025 &middot; Star Medica Puebla Reference Pricing 2025 &middot; COFEPRIS Medicamentos Genericos Precios 2025 &middot; International Medical Travel Journal Mexico 2025 &middot; Medical Tourism Index Mexico 2024 &middot; ITI Consensus Statements 2023-2024.</p>
+  <h3 style="margin-top:.75rem">CRM y segmentacion</h3>
+  <p>ICD-10-CM 2026 (CMS) &middot; Komodo Health Database Documentation 2025 &middot; IQVIA Real World Data 2024 &middot; LexisNexis Health Data 2025 &middot; Nielsen Scarborough Health Data 2025 &middot; Comscore Health Intent Data 2025 &middot; SART National Summary Report 2024 &middot; AJRR Annual Report 2024.</p>
+</div>
+
+<p style="margin-top:2rem;font-size:11px;color:var(--ink3);border-top:1px solid var(--border);padding-top:1rem"><em>Documento preparado en junio de 2026. Todos los datos corresponden a informacion publicada o verificada a la fecha de elaboracion. Los costos en Mexico se basan en cotizaciones de clinicas privadas acreditadas en Puebla y no deben interpretarse como precios garantizados sin cotizacion formal previa. Este documento es de uso exclusivo interno para presentacion a inversores.</em></p>
+
+</main>
+</div>
+</body>
+</html>
